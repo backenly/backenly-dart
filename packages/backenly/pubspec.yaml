@@ -1,0 +1,15 @@
+name: backenly
+description: Official Backenly Dart SDK — typed database, auth, storage, realtime SSE, presence, broadcast, and RPC client.
+version: 0.5.0
+homepage: https://backenly.com/docs/database
+repository: https://github.com/backenly/backenly-dart
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  http: ^1.2.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
